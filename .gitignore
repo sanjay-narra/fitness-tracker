@@ -1,5 +1,20 @@
+# Virtual environments
+.venv/
 venv/
+env/
+
+# Python
 __pycache__/
 *.pyc
+
+# Database and collected static files
 db.sqlite3
 staticfiles/
+
+# Secrets
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
