@@ -80,7 +80,7 @@ Built end-to-end: database design → authentication → CRUD → API → Chart.
 | Layer | Technology | Purpose |
 |-------|------------|---------|
 | Backend | Python 3.13 | Core language |
-| Framework | Django 4.2 | Web framework & ORM |
+| Framework | Django 6.0.3| Web framework & ORM |
 | API | Django REST Framework | REST API |
 | Database | SQLite | Data storage |
 | Frontend | HTML5, CSS3 | Templates & styling |
